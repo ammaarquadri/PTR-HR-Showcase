@@ -2,7 +2,7 @@
 
 <img src="assets/logo.svg" alt="PTR logo" width="92" />
 
-# PTR — People Talent Recruitment
+# PTR - People Talent Recruitment
 ### HR Management System
 
 [![Animated project title](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&pause=1500&color=22D3EE&center=true&vCenter=true&width=650&lines=Where+Technology+Meets+Talent.;Connecting+Talent.+Simplifying+Recruitment.;From+Concept+to+Cloud.)](https://ptr-hr-website.ammaarquadri7.workers.dev/)
